@@ -1,0 +1,45 @@
+body {
+    background-color: rgb(44, 44, 44);
+}
+
+body h1 {
+    text-align: center;
+    color: beige;
+    text-shadow: 0 0 20px beige;
+    padding-bottom: 10px;
+    font-family: monospace;
+    font-size: 36.667px;
+    margin-bottom: 30px;
+}
+
+.figs {
+    color: beige;
+    font-family: monospace;
+    font-size: 20px;
+    gap: 20px;
+}
+
+.figs img {
+    border-radius: 7.5px;
+    box-shadow: 0 0 17.5px beige;
+    margin-bottom: 10px;
+}
+
+.buttons {
+    text-align: center;
+}
+
+.buttons a {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    color: beige;
+    font-family: monospace;
+    font-size: 18px;
+    text-decoration: underline;
+    text-align: center;
+}
+
+.buttons a:hover {
+    text-shadow: 0 0 12.5px beige;
+}

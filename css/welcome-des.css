@@ -1,0 +1,30 @@
+body {
+    background-color: rgb(44, 44, 44);
+}
+
+.welcome {
+    text-align: center;
+    display: inline-block;
+    color:beige;
+    font-family: monospace;
+    font-size: 20px;
+}
+
+.buttons {
+    text-align: center;
+}
+
+.buttons a {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    color: beige;
+    font-family: monospace;
+    font-size: 18px;
+    text-decoration: underline;
+    text-align: center;
+}
+
+.buttons a:hover {
+    text-shadow: 0 0 12.5px beige;
+}
